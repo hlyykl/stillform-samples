@@ -57,6 +57,6 @@ Short practical guides on sizes, cropping, printing and calm setups: [stillform.
 
 ## License
 
-The images in `` are low-resolution previews shared for personal, non-commercial use. Full-resolution files are delivered through [Stillform](https://stillform.art). No redistribution or resale.
+The images in this repository are low-resolution previews shared for personal, non-commercial use. Full-resolution files are delivered through [Stillform](https://stillform.art). No redistribution or resale.
 
 Questions: leinet88@outlook.com
